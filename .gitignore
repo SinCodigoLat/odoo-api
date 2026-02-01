@@ -1,0 +1,19 @@
+# Credenciales y estado
+.env
+.env.local
+.env.*.local
+.sync-state.json
+
+# Node
+node_modules/
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
